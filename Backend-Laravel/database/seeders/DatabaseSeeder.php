@@ -1,0 +1,30 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $this->call([
+            RoleSeeder::class,
+            SkillSeeder::class,
+            SettingsSeeder::class,
+            UserSeeder::class,
+            ProfileSeeder::class,
+            MentorSeeder::class,
+            StudentSeeder::class,
+            AvailabilitySeeder::class,
+            BookingSeeder::class,
+            NotificationSeeder::class,
+            MessageSeeder::class,
+            AnalyticsSeeder::class,
+            AuditSeeder::class,
+            AIRequestSeeder::class,
+        ]);
+    }
+}
